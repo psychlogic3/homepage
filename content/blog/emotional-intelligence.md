@@ -5,8 +5,8 @@ description: Emotional intelligence is the ability to notice, understand, use an
 category: theories
 date: 2026-12-28
 series: theory
-hook: During a group project, Sana notices that Dev has gone quiet after his idea was rejected. Instead of carrying on, she asks him to explain it again and builds on part of it. The group gets back on track. Was that just kindness, or a skill?
-image: /assets/img/blog/emotional-intelligence.jpg
+hook: During a group project, Sofia notices that Ben has gone quiet after his idea was rejected. Instead of carrying on, she asks him to explain it again and builds on part of it. The group gets back on track. Was that just kindness, or a skill?
+image: /assets/img/blog/emotional-intelligence.svg
 image_alt: Two people in conversation, with soft coloured shapes of feelings floating gently between them.
 keywords: emotional intelligence, EQ meaning, Salovey and Mayer, Goleman emotional intelligence, MSCEIT, ability model
 ---
@@ -24,7 +24,7 @@ Mayer and Salovey describe EI as a set of four connected abilities, often shown 
 | **3. Understanding emotions** | Knowing how emotions combine and change | Knowing that frustration can turn into anger |
 | **4. Managing emotions** | Regulating feelings in yourself and others | Calming down before replying to a harsh message |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/emotional-intelligence-2.jpg" alt="A four-step staircase made of soft pastel blocks, each step carrying a small symbol: an eye, a lightbulb, a puzzle piece and a calm hand." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Mayer and Salovey's four branches of emotional intelligence.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/emotional-intelligence-2.svg" alt="Four steps: perceive, use, understand and manage emotions." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Mayer and Salovey&#x27;s four branches of emotional intelligence.</figcaption></figure>
 
 ## Different models of EI
 | Model | Main idea | Measured by |
@@ -36,7 +36,7 @@ Mayer and Salovey describe EI as a set of four connected abilities, often shown 
 ## Is EQ more important than IQ?
 This popular claim goes too far. Research shows EI is **related** to better relationships, well-being and some aspects of job performance, especially in jobs with a lot of emotional work. But IQ remains a strong predictor of academic and job performance, and some EI measures overlap with personality traits, such as agreeableness and emotional stability, from the [Big Five](../big-five-personality-traits/). Mayer, Salovey and Caruso (2008) argue that EI is best treated as a real but specific ability, not a cure-all.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/emotional-intelligence-3.jpg" alt="A small group of students around a table, one gently listening while another speaks, warm library light." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">EI shows up in everyday moments like noticing and responding to how others feel.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/emotional-intelligence-3.svg" alt="Three cards: the ability model, the trait model and the mixed model." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Researchers define and measure emotional intelligence in three different ways.</figcaption></figure>
 
 ## Can you improve it?
 Some training programmes show modest gains, especially in **recognising** and **managing** emotions. Simple habits help too:

@@ -5,8 +5,8 @@ description: A growth mindset is the belief that abilities can be developed thro
 category: learning-cognition
 date: 2026-12-28
 series: theory
-hook: Two students fail the same statistics quiz. Anu thinks, "I'm just not a maths person." Kabir thinks, "I haven't figured out standard deviation yet." Next week, only one of them opens the textbook again. Can a single belief change what we try?
-image: /assets/img/blog/growth-mindset.jpg
+hook: Two students fail the same statistics quiz. Ana thinks, "I'm just not a maths person." Kai thinks, "I haven't figured out standard deviation yet." Next week, only one of them opens the textbook again. Can a single belief change what we try?
+image: /assets/img/blog/growth-mindset.svg
 image_alt: A small seedling growing out of an open book, its leaves turning into tiny climbing steps.
 keywords: growth mindset, fixed mindset, Carol Dweck, growth mindset meaning, praise effort
 ---
@@ -28,7 +28,7 @@ Most people are a mix of both, and the mix can change from one subject to anothe
 ## The praise study
 In a famous 1998 study, Claudia Mueller and Carol Dweck gave children a set of puzzles. Afterwards, some were praised for their **intelligence** ("You must be smart") and others for their **effort** ("You must have worked hard"). When the puzzles got harder, the children praised for intelligence enjoyed them less, gave up sooner and were more likely to exaggerate their scores. Children praised for effort kept going.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/growth-mindset-2.jpg" alt="Two children at a table with puzzles; one smiling and trying again, the other looking at a gold star with worry." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">How children are praised can shape how they respond to difficulty.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/growth-mindset-2.svg" alt="Fixed mindset statements compared with growth mindset statements." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">How we explain difficulty can shape whether we keep trying.</figcaption></figure>
 
 ## Does it really work?
 This is where honest reading matters. Early results were very exciting, but later, larger studies found the effects are **real but small**.
@@ -38,7 +38,7 @@ This is where honest reading matters. Early results were very exciting, but late
 
 So a growth mindset is not magic. It helps most when it comes with **good strategies, feedback and a supportive environment**, not just a poster saying "Never give up".
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/growth-mindset-3.jpg" alt="A student at a desk switching between study tools: flashcards, a practice test and a friend explaining something." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Effort works best when it comes with good strategies and support.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/growth-mindset-3.svg" alt="Four steps: effort, better strategies, feedback and help, improvement." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Effort works best when it comes with good strategies and support.</figcaption></figure>
 
 ## Common myths
 - **"Just praise effort."** Praising effort that isn't working can backfire. Praise the process: the strategy, the practice and the improvement.

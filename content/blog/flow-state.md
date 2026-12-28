@@ -6,7 +6,7 @@ category: theories
 date: 2026-12-28
 series: theory
 hook: Zara sits down to sketch "for ten minutes". When she looks up, it's dark outside and two hours have gone. She forgot to check her phone, forgot she was hungry, and feels oddly refreshed. Where did the time go?
-image: /assets/img/blog/flow-state.jpg
+image: /assets/img/blog/flow-state.svg
 image_alt: A person painting at an easel, surrounded by gentle golden swirls like a river carrying them along.
 keywords: flow state, flow psychology, Csikszentmihalyi flow, how to get into flow, challenge skill balance
 ---
@@ -24,7 +24,7 @@ Flow happens when the **challenge** of a task is high and well matched to your *
 | Low | Low | Apathy |
 | High | High | **Flow** |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/flow-state-2.jpg" alt="A simple hill path where a hiker walks along a golden middle lane between a steep cliff and a flat, dull field." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Flow sits in the channel where challenge and skill rise together.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/flow-state-2.svg" alt="A chart with skill across and challenge up: anxiety top-left, boredom bottom-right, apathy bottom-left, flow along the diagonal." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Flow sits in the channel where challenge and skill rise together.</figcaption></figure>
 
 ## What flow feels like
 Csikszentmihalyi listed several features that often appear together:
@@ -45,7 +45,7 @@ Csikszentmihalyi listed several features that often appear together:
 - **Remove distractions.** Put your phone in another room for one focused block.
 - **Build in feedback.** Practice questions with answers give instant feedback, which helps flow far more than just rereading.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/flow-state-3.jpg" alt="A tidy desk with a single open notebook, a timer and a cup of tea, the phone placed face down far away on a shelf." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">A clear goal and fewer distractions make flow more likely.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/flow-state-3.svg" alt="A checklist for flow: one clear goal, a little harder than easy, phone away, instant feedback." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">A clear goal and fewer distractions make flow more likely.</figcaption></figure>
 
 ## Flow and well-being
 Flow is linked with positive psychology because people often describe flow moments as among the most satisfying in their lives. It connects with ideas such as intrinsic motivation in [self-determination theory](../self-determination-theory/) and the performance curve in the [Yerkes-Dodson law](../yerkes-dodson-law/).

@@ -4,7 +4,7 @@ short: Burnout
 description: Burnout is a state of exhaustion, detachment and reduced effectiveness caused by long-term work or study stress that has not been managed well.
 category: clinical
 date: 2026-12-28
-image: /assets/img/blog/burnout.jpg
+image: /assets/img/blog/burnout.svg
 image_alt: A candle burnt almost to the bottom on a desk full of papers, with soft evening light.
 keywords: burnout, burnout symptoms, signs of burnout, WHO burnout definition, student burnout, Maslach
 takeaways:
@@ -33,7 +33,7 @@ The WHO definition draws on decades of research by psychologist **Christina Masl
 | **Mental distance or cynicism** | Feeling detached, negative or "I don't care any more" about the work |
 | **Reduced efficacy** | Feeling that you're not getting anything done, or not good at it |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/burnout-2.jpg" alt="Three small glass jars on a shelf, the first nearly empty of golden light, the second clouded grey, the third with a tiny flickering spark." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Burnout has three parts: exhaustion, distance and feeling less effective.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/burnout-2.svg" alt="Three cards: exhaustion, distance or cynicism, and reduced efficacy." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Burnout has three parts: exhaustion, distance and feeling less effective.</figcaption></figure>
 
 ## What causes it?
 Maslach and Michael Leiter point mostly to the **situation**, not the person. Six areas often go wrong:
@@ -55,7 +55,7 @@ For students, this can look like months of exam preparation with no breaks, uncl
 - Headaches, stomach trouble or getting ill more often
 - Pulling away from friends and hobbies
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/burnout-3.jpg" alt="A person sitting on a bench in a green park with a friend, a closed laptop beside them, warm afternoon sun." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Rest, support and changes to the situation all help recovery.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/burnout-3.svg" alt="Six cards: workload, control, reward, community, fairness and values." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Maslach and Leiter&#x27;s six areas: burnout grows when several of these go wrong.</figcaption></figure>
 
 ## What helps
 - **Change what you can about the situation**, such as workload, deadlines or how tasks are shared.

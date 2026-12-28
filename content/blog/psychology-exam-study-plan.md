@@ -16,6 +16,3 @@ Choose one concept at a time. Read it, close the source and explain it using a n
 Label each error by its cause, such as confusion between two concepts, incorrect calculation or running out of time. Go back to the concept if you misunderstood it. If you rushed the question, practise under realistic timing again.
 ## Check progress every week
 Revisit one older topic and one current topic in the same session. Use official current syllabi and the exam’s own published materials to decide how to allocate your remaining time.
-## Further reading
-
-- [IIT Guwahati, GATE Psychology syllabus (2026)](https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/XH-C5_2026_Syllabus.pdf)

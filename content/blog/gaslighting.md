@@ -5,8 +5,8 @@ description: Gaslighting is a form of manipulation in which someone repeatedly m
 category: relationships
 date: 2026-12-28
 series: theory
-hook: Priya is sure her partner promised to come to her cousin's wedding. When she brings it up, he says, "I never said that. You always remember things wrong." It isn't the first time. Slowly, Priya starts checking her own memory before she trusts it. What is happening here?
-image: /assets/img/blog/gaslighting.jpg
+hook: Sara is sure her partner promised to come to her cousin's wedding. When she brings it up, he says, "I never said that. You always remember things wrong." It isn't the first time. Slowly, Sara starts checking her own memory before she trusts it. What is happening here?
+image: /assets/img/blog/gaslighting.svg
 image_alt: An old-fashioned gas lamp glowing softly in a room, with a person's reflection blurred and doubled in a window.
 keywords: gaslighting, what is gaslighting, gaslighting meaning, signs of gaslighting, gaslighting examples
 ---
@@ -21,7 +21,7 @@ The word comes from the 1938 play *Gas Light* and its 1944 film version, in whic
 ## Is every disagreement gaslighting?
 No. People remember things differently all the time, and honest disagreement is normal. Gaslighting is different because it is **repeated**, it pushes one person's version of reality as the only truth, and it usually happens where there is a **power imbalance**, such as a partner, a parent, a boss or a group. Sociologist Paige Sweet (2019) argues that gaslighting works best when it draws on wider stereotypes, for example "you're too emotional", which make one person's account seem less believable.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/gaslighting-2.jpg" alt="Two hands holding opposite ends of a torn photograph, one piece in sharp focus and the other faded." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Gaslighting is not a single disagreement. It is a repeated pattern of rewriting what happened.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/gaslighting-2.svg" alt="Four steps: something happens, it is denied, feelings are dismissed, and self-doubt grows." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Gaslighting is a repeated pattern of rewriting what happened, not a single disagreement.</figcaption></figure>
 
 ## Common signs
 | What the other person does | What it can sound like |
@@ -34,7 +34,7 @@ No. People remember things differently all the time, and honest disagreement is 
 
 People who are being gaslit often notice that they apologise a lot, feel confused after conversations, keep notes to prove what was said, or feel they "can't do anything right".
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/gaslighting-3.jpg" alt="A person sitting calmly by a sunny window writing in a journal, with a friend's hand resting on their shoulder." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Writing things down and talking to someone you trust can help you check reality.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/gaslighting-3.svg" alt="A checklist of ways to check reality: write things down, talk to someone you trust, notice the pattern, set calm limits." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Writing things down and talking to someone you trust can help you check reality.</figcaption></figure>
 
 ## What can help
 - **Write things down** soon after they happen, with dates.

@@ -42,7 +42,7 @@ CATEGORIES = [
     ("social", "Social psychology", "Why we conform, help, love and judge.", "sage", "friends talking in a park"),
     ("relationships", "Love & relationships", "Attachment, connection and how we bond.", "blush", "two hands held gently"),
     ("research", "Research & statistics", "Methods, designs and the numbers behind studies.", "sky", "sticky notes and a laptop on a desk"),
-    ("exam-guides", "Exam guides", "Study strategy for GATE, UGC NET, CUET PG and clinical entrances.", "butter", "a student studying at a sunlit desk"),
+    ("exam-guides", "Exam guides", "Study plans and exam strategy for psychology students anywhere.", "butter", "a student studying at a sunlit desk"),
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 
@@ -520,7 +520,7 @@ def post_page(p, posts):
 {vid}
 {faq}
 {refs}
-<div class="a-cta"><h2 class="a-cta-h">Studying this for an exam?</h2><p>Free animated lectures, mock tests with explanations and notes mapped to NET, CUET PG and RCI.</p>
+<div class="a-cta"><h2 class="a-cta-h">Studying this for an exam?</h2><p>Free animated lectures, mock tests with explanations and notes for psychology students everywhere.</p>
 <p><a class="btn btn-dark" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch lectures</span></a> <a class="btn btn-light" href="{FORMS}" rel="noopener">See courses</a></p></div>
 </article>
 <aside class="toc" aria-label="On this page"><h2 class="toc-h">On this page</h2><ol>{toc_html}</ol></aside>

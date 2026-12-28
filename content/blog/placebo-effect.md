@@ -6,7 +6,7 @@ category: research
 date: 2026-12-28
 series: theory
 hook: Two patients get the same white pill for a headache. One is told it's a strong new painkiller. The other is told it's a vitamin. The first patient's headache eases much faster. The pill was sugar both times. How?
-image: /assets/img/blog/placebo-effect.jpg
+image: /assets/img/blog/placebo-effect.svg
 image_alt: Two identical white pills on a saucer, one glowing with a soft golden light.
 keywords: placebo effect, what is the placebo effect, nocebo effect, placebo control group, double-blind study
 ---
@@ -21,7 +21,7 @@ A **placebo** is a treatment with no active ingredient, such as a sugar pill or 
 - **Conditioning.** If taking a pill has helped many times before, the act of taking a pill can become a learned cue for relief, similar to [classical conditioning](../classical-vs-operant-conditioning/).
 - **Context.** A warm doctor, a clinic setting, even the colour and price of a pill can strengthen the effect.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/placebo-effect-2.jpg" alt="A calm doctor's consulting room with warm light, a kind doctor listening to a patient, a small pill bottle on the desk." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Care, setting and expectations all add to the placebo effect.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/placebo-effect-2.svg" alt="Four steps: take a pill, expect relief, the brain&#x27;s own pain relief switches on, feel better." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Care, setting and expectations all add to the placebo effect.</figcaption></figure>
 
 ## The nocebo effect
 The opposite also happens. When people expect side effects, they are more likely to feel them, even from a placebo. This is called the **nocebo effect**. It is one reason why the way side-effect warnings are worded matters.
@@ -35,7 +35,7 @@ Because expectation alone can make people feel better, a new treatment has to be
 | Random assignment | Makes the groups similar at the start |
 | Double-blind | Neither participants nor researchers know who got the real treatment, so expectations can't bias the results |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/placebo-effect-3.jpg" alt="Two identical sealed envelopes labelled only with shapes, a circle and a triangle, on a research desk with a clipboard." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">In a double-blind trial, nobody knows which treatment each person received.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/placebo-effect-3.svg" alt="Participants are randomly split into a real treatment group and a placebo group, and nobody knows who got which." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">In a double-blind trial, neither participants nor researchers know who received what.</figcaption></figure>
 
 ## How strong is it?
 Placebo effects are real but have limits. A large 2001 review by Asbjørn Hróbjartsson and Peter Gøtzsche found little effect on objective measures such as blood tests, but some benefit for pain and other self-reported outcomes. A placebo **cannot** shrink a tumour or cure an infection, so it is never a replacement for proven treatment.

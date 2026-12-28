@@ -4,7 +4,7 @@ short: ADHD in adults
 description: ADHD does not always end in childhood. Learn how adult ADHD shows up, what the DSM-5-TR criteria say and which common myths are wrong.
 category: clinical
 date: 2026-12-28
-image: /assets/img/blog/adhd-in-adults.jpg
+image: /assets/img/blog/adhd-in-adults.svg
 image_alt: An adult at a desk surrounded by floating sticky notes, browser tabs and a ringing alarm clock, looking for focus.
 keywords: ADHD in adults, adult ADHD symptoms, DSM-5-TR ADHD criteria, inattentive ADHD, ADHD myths
 video: ub6QhTowass | Neurodevelopmental Disorders: ADHD, Autism & More | 44:23
@@ -33,7 +33,7 @@ faq:
 | Impulsivity | Shouts out answers, can't wait a turn | Interrupts, quick decisions, impulsive spending |
 | Organisation | Messy schoolbag | Unpaid bills, chaotic schedule, unfinished projects |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/adhd-in-adults-2.jpg" alt="A split scene: a child bouncing on a sofa on the left, an adult tapping a pen in a meeting on the right, both drawn in the same warm style." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The same condition can look very different at different ages.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/adhd-in-adults-2.svg" alt="How ADHD can look in children compared with adults." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The same condition can look very different at different ages.</figcaption></figure>
 
 ## What the DSM-5-TR asks for
 In simple terms, the DSM-5-TR criteria need:
@@ -55,7 +55,7 @@ Based on which symptoms dominate, the presentation is described as **predominant
 - **"You grow out of it."** Many adults still have symptoms, though they may look different.
 - **"People with ADHD can't focus at all."** Many can focus intensely on things they find interesting. This is sometimes called hyperfocus.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/adhd-in-adults-3.jpg" alt="An organised desk with a large wall planner, coloured folders and a simple checklist, sunlight through a window." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Treatment and practical systems can make daily life much easier.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/adhd-in-adults-3.svg" alt="Key DSM-5-TR points: five or more symptoms for adults, several before age 12, two or more settings, reduced functioning." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Only a qualified professional can diagnose ADHD after a full assessment.</figcaption></figure>
 
 ## Getting help
 ADHD can only be diagnosed by a qualified professional, such as a psychiatrist or clinical psychologist, after a full assessment. Treatment can include medication, coaching, cognitive behavioural therapy and practical systems for planning. If you recognise yourself here, speaking to a doctor is a good first step.

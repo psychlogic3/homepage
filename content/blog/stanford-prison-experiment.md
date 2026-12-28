@@ -6,7 +6,7 @@ category: social
 date: 2026-12-28
 series: theory
 hook: A college student puts on mirrored sunglasses and a khaki uniform. A day later, he is ordering other students to do push-ups at 2 a.m. Was it the role that changed him, or was something else going on?
-image: /assets/img/blog/stanford-prison-experiment.jpg
+image: /assets/img/blog/stanford-prison-experiment.svg
 image_alt: A basement corridor with painted cell doors, a pair of mirrored sunglasses resting on a wooden stool.
 keywords: Stanford prison experiment, Zimbardo, Stanford prison experiment explained, social roles, situational power, BBC prison study
 ---
@@ -19,7 +19,7 @@ Zimbardo also acted as the prison "superintendent", which meant he was both runn
 ## What happened?
 Prisoners were "arrested" at home by real police, given numbers instead of names and dressed in smocks. Guards wore uniforms and mirrored sunglasses. Within days, some guards became harsh and humiliating, and several prisoners showed serious distress. After a graduate student, Christina Maslach, objected to the conditions, Zimbardo ended the study early.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/stanford-prison-experiment-2.jpg" alt="Two groups of young men in contrasting uniforms, khaki guards on one side and prisoners in plain smocks on the other, in a stylised basement." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Students were randomly assigned to be guards or prisoners.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/stanford-prison-experiment-2.svg" alt="Guards with uniforms, sunglasses and power, compared with prisoners in smocks with numbers and little control." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Students were randomly assigned to be guards or prisoners.</figcaption></figure>
 
 ## The original explanation
 Zimbardo argued that the **situation and the roles** people are given can override their personal values. He linked this to **deindividuation**: uniforms, numbers and sunglasses made people feel less like individuals and less responsible for what they did. The study became one of the best-known examples of "situational power" in psychology.
@@ -35,7 +35,7 @@ Zimbardo argued that the **situation and the roles** people are given can overri
 
 In 2019, Thibault Le Texier published an analysis of the archives arguing that the study was closer to a staged demonstration than a controlled experiment.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/stanford-prison-experiment-3.jpg" alt="A balanced scale with a uniform on one side and a thoughtful person's silhouette on the other." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Later research suggests roles matter, but people also choose how they act.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/stanford-prison-experiment-3.svg" alt="The original claim that roles change people, compared with later evidence that guards were coached." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Later research suggests roles matter, but people also choose how they act.</figcaption></figure>
 
 ## What later research found
 In the **BBC Prison Study** (2002), Stephen Reicher and Alex Haslam set up a similar prison without coaching the guards. The guards did **not** turn cruel on their own. Instead, the groups that developed a strong shared identity took control. This fits **social identity theory**: people act on roles when they identify with the group and its leaders, not automatically.

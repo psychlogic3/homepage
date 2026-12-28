@@ -5,8 +5,8 @@ description: Impostor syndrome is the persistent feeling that your success is un
 category: theories
 date: 2026-12-28
 series: theory
-hook: Rahul tops his class test. His first thought is not "I worked hard". It is "The paper was easy" and "Next time they'll see I don't really get it". Why do some of the most capable people feel like they are faking it?
-image: /assets/img/blog/impostor-syndrome.jpg
+hook: Leo tops his class test. His first thought is not "I worked hard". It is "The paper was easy" and "Next time they'll see I don't really get it". Why do some of the most capable people feel like they are faking it?
+image: /assets/img/blog/impostor-syndrome.svg
 image_alt: A young graduate looking into a mirror that shows them wearing a paper mask, while trophies sit behind them.
 keywords: impostor syndrome, imposter syndrome meaning, impostor phenomenon, Clance and Imes, feeling like a fraud
 ---
@@ -21,7 +21,7 @@ Psychologists Pauline Clance and Suzanne Imes first described it in 1978 as the 
 ## The impostor cycle
 Clance described a loop that keeps the feeling alive. Facing a task, the person feels anxious and either over-prepares or procrastinates and then rushes. When things go well, they credit the huge effort or plain luck instead of their ability. So the success never "counts", and the next task starts the worry all over again.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/impostor-syndrome-2.jpg" alt="A circular path with five stepping stones around a worried student at a desk." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The impostor cycle: each success is explained away, so the doubt comes back.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/impostor-syndrome-2.svg" alt="A cycle: new task, worry, over-preparing or delaying, success, and putting it down to luck." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The impostor cycle: each success is explained away, so the doubt comes back.</figcaption></figure>
 
 ## Common signs
 - Brushing off compliments ("Anyone could have done it")
@@ -33,7 +33,7 @@ Clance described a loop that keeps the feeling alive. Facing a task, the person 
 ## How common is it?
 A 2020 systematic review by Dena Bravata and colleagues looked at 62 studies and found rates that ranged widely, from about 9% to 82%, depending on the group and how it was measured. The feeling is especially common at transition points, such as starting university, a first job or a promotion.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/impostor-syndrome-3.jpg" alt="A student writing in a small notebook titled with a star, with a sunny window and a cup of tea." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Keeping a record of real evidence helps balance the doubt.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/impostor-syndrome-3.svg" alt="Feelings such as &#x27;I&#x27;m a fraud&#x27; compared with facts such as strong marks and good feedback." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Separating feelings from facts helps balance the doubt.</figcaption></figure>
 
 ## What helps
 - **Name it.** Simply knowing the pattern has a name often reduces its power.

@@ -5,8 +5,8 @@ description: Procrastination is the voluntary delay of a task despite expecting 
 category: learning-cognition
 date: 2026-12-28
 series: theory
-hook: Aryan has an assignment due on Friday. On Monday he cleans his room. On Tuesday he reorganises his notes by colour. On Wednesday he watches "just one" video. On Thursday night he panics. He isn't lazy, so what is he really avoiding?
-image: /assets/img/blog/why-we-procrastinate.jpg
+hook: Alex has an assignment due on Friday. On Monday he cleans his room. On Tuesday he reorganises his notes by colour. On Wednesday he watches "just one" video. On Thursday night he panics. He isn't lazy, so what is he really avoiding?
+image: /assets/img/blog/why-we-procrastinate.svg
 image_alt: A student on a sofa surrounded by a tidy room, while a large untouched book glows softly on the desk behind them.
 keywords: procrastination psychology, why do we procrastinate, how to stop procrastinating, temporal motivation theory, implementation intentions
 ---
@@ -19,7 +19,7 @@ Psychologists Fuschia Sirois and Timothy Pychyl argue that procrastination is ma
 
 <aside class="concept-sequence" aria-label="The procrastination loop"><ol><li>Task feels unpleasant</li><li>Avoid it</li><li>Instant relief</li><li>Guilt and stress grow</li><li>Task feels even worse</li></ol></aside>
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/why-we-procrastinate-2.jpg" alt="A student holding a cloud-shaped balloon labelled with no words, choosing between a heavy book and a bright phone screen." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Avoiding a task brings quick relief, which makes avoidance more likely next time.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/why-we-procrastinate-2.svg" alt="A loop: the task feels unpleasant, you avoid it, you feel quick relief, stress and guilt grow." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Avoiding a task brings quick relief, which makes avoidance more likely next time.</figcaption></figure>
 
 ## The procrastination equation
 In a 2007 review of hundreds of studies, Piers Steel described **temporal motivation theory**. Put simply, we are more motivated when:
@@ -40,7 +40,7 @@ This explains why deadlines work: as the deadline gets close, the delay shrinks 
 - **Remove temptations.** Phone in another room, website blocker on.
 - **Be kind to yourself.** A study by Michael Wohl and colleagues found that students who forgave themselves for procrastinating on one exam procrastinated less on the next.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/why-we-procrastinate-3.jpg" alt="A small calendar with tiny checkmarks, a sand timer and a single sticky note on a laptop, in morning sunlight." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Small first steps and clear if-then plans make it easier to begin.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/why-we-procrastinate-3.svg" alt="A checklist: a tiny first step, an if-then plan, remove temptations, forgive yourself." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Small first steps and clear if-then plans make it easier to begin.</figcaption></figure>
 
 <div class="callout tip"><b>Study tip</b>Start with practice questions instead of rereading. Answering a question gives quick feedback, which makes the task feel less vague, and vagueness is a big trigger for delay.</div>
 

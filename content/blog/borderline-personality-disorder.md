@@ -4,7 +4,7 @@ short: Borderline personality disorder
 description: Borderline personality disorder involves intense, fast-changing emotions, unstable relationships and self-image, and impulsive behaviour. It is treatable.
 category: clinical
 date: 2026-12-28
-image: /assets/img/blog/borderline-personality-disorder.jpg
+image: /assets/img/blog/borderline-personality-disorder.svg
 image_alt: A figure standing in calm water while waves of warm and cool colours swirl dramatically around them.
 keywords: borderline personality disorder, BPD symptoms, BPD DSM-5-TR criteria, dialectical behaviour therapy, DBT
 video: pCAdpiVXlNg | Cluster B Personality Disorders
@@ -27,7 +27,7 @@ faq:
 
 People with BPD often feel emotions very intensely and find it hard to return to calm. Relationships can swing between feeling very close and feeling hurt or abandoned.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/borderline-personality-disorder-2.jpg" alt="A small boat on a lake where the water changes from calm gold to stormy blue within a few metres." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">In BPD, emotions can change quickly and feel overwhelming.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/borderline-personality-disorder-2.svg" alt="Mood changes in BPD compared with bipolar disorder." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">In BPD, emotions can change quickly and feel overwhelming.</figcaption></figure>
 
 ## The nine DSM-5-TR criteria
 A diagnosis needs **at least five** of these nine, starting by early adulthood and showing up in many situations:
@@ -54,7 +54,7 @@ There is no single cause. Researchers point to a mix of **genetic sensitivity** 
 - Other therapies with good evidence include **mentalisation-based treatment** and **schema therapy**.
 - Medicines may help with specific symptoms, but therapy is the main treatment.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/borderline-personality-disorder-3.jpg" alt="Four smooth stepping stones crossing a stream, each a different soft colour, leading to a sunny bank." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">DBT teaches four skill sets that help people cross from overwhelm to calm.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/borderline-personality-disorder-3.svg" alt="Four cards: mindfulness, distress tolerance, emotion regulation and interpersonal effectiveness." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">DBT teaches four skill sets that help people move from overwhelm to calm.</figcaption></figure>
 
 ## Getting help
 If you or someone you know shows these patterns, a psychiatrist or clinical psychologist can do a proper assessment. If someone is at risk of harming themselves, contact local emergency services or a crisis line in your country straight away. Our psychologist-led [support group](https://forms.psychlogic.in/support-group/) is also a safe space to talk.

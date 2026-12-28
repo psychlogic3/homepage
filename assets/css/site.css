@@ -560,3 +560,12 @@ body:has(dialog[open]) { overflow: hidden; }
 /* Tables and tip boxes: keep soft corners (the theme sets --r-sm to 999px for pill buttons) */
 .tbl { border-radius: 16px; }
 .callout { border-radius: 18px; }
+
+/* Wide tables scroll inside their box on phones instead of pushing out of the page */
+.a-grid > * { min-width: 0; }
+.tbl { max-width: 100%; -webkit-overflow-scrolling: touch; }
+@media (max-width: 600px) {
+  .tbl table { min-width: 0; font-size: 14.5px; }
+  .tbl th, .tbl td { padding: 10px 11px; }
+  .tbl table:has(th:nth-child(4)) { min-width: 520px; }  /* only wide tables (4+ columns) scroll sideways */
+}

@@ -46,4 +46,4 @@ In **Festinger and Carlsmith's 1959 study**, students did a boring task (turning
 
 ## Why it matters
 
-Dissonance explains attitude change, persuasion, brand loyalty and why people double down on choices. It is a core topic in social psychology units of UGC NET and CUET PG.
+Dissonance explains attitude change, persuasion, brand loyalty and why people double down on choices. It is a core topic in almost every social psychology course and exam.

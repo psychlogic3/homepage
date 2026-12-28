@@ -5,8 +5,8 @@ description: The sunk cost fallacy is continuing something because of what you h
 category: learning-cognition
 date: 2026-12-28
 series: theory
-hook: Kiran is an hour into a film he isn't enjoying. "I've already paid for the ticket," he tells himself, and stays for another dull hour. The money is gone either way. Why does it still feel like a reason to stay?
-image: /assets/img/blog/sunk-cost-fallacy.jpg
+hook: Tom is an hour into a film he isn't enjoying. "I've already paid for the ticket," he tells himself, and stays for another dull hour. The money is gone either way. Why does it still feel like a reason to stay?
+image: /assets/img/blog/sunk-cost-fallacy.svg
 image_alt: A person standing in a deep hole holding a spade, with a ladder leaning just beside them.
 keywords: sunk cost fallacy, sunk cost effect, sunk cost examples, Arkes and Blumer, Concorde fallacy, decision making
 ---
@@ -21,7 +21,7 @@ The logic error is simple: what's gone is gone whichever way you decide. A good 
 ## The theatre ticket study
 In 1985, Hal Arkes and Catherine Blumer ran a neat field experiment. People buying season tickets for a university theatre were **randomly** given either the full price, a small discount or a bigger discount. Over the first half of the season, people who had **paid full price went to more plays** than those who got discounts. Paying more made them feel they had to "get their money's worth", even though the plays were the same.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/sunk-cost-fallacy-2.jpg" alt="Three theatre tickets of different sizes fanned out on a velvet seat, the largest one glowing gold." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">People who paid more for their tickets went to more plays.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/sunk-cost-fallacy-2.svg" alt="People who paid full price went to more plays than those who got a discount." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">In Arkes and Blumer&#x27;s study, paying more made people go to more plays.</figcaption></figure>
 
 ## Everyday examples
 | Situation | The sunk cost thinking |
@@ -39,7 +39,7 @@ It is also called the **Concorde fallacy**, after the supersonic jet that Britai
 - **Not wanting to "waste"**: many people are taught from childhood that wasting is wrong.
 - **Cognitive dissonance**: having invested a lot, we want to believe it was worth it. See our guide to [cognitive dissonance](../cognitive-dissonance/).
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/sunk-cost-fallacy-3.jpg" alt="A fork in a forest path, one side dark and overgrown, the other bright and open, with a walker pausing to read a blank signpost." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Better decisions look forward at what comes next, not back at what's already spent.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/sunk-cost-fallacy-3.svg" alt="A decision point: looking back at what&#x27;s spent leads to more loss, looking forward leads to a better decision." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Better decisions look forward at what comes next, not back at what&#x27;s already spent.</figcaption></figure>
 
 ## How to avoid it
 - **Ask a fresh question:** "If I were starting today, with what I know now, would I choose this?"

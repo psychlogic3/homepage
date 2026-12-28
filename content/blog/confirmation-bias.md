@@ -5,8 +5,8 @@ description: Confirmation bias is the habit of looking for, noticing and remembe
 category: learning-cognition
 date: 2026-12-28
 series: theory
-hook: Meera is sure her new phone drains its battery faster than the old one. Every time it dips below half, she notices. Every afternoon when it is still at 70 per cent, she doesn't. A week later she is more convinced than ever. Did the phone change, or did her attention?
-image: /assets/img/blog/confirmation-bias.jpg
+hook: Maya is sure her new phone drains its battery faster than the old one. Every time it dips below half, she notices. Every afternoon when it is still at 70 per cent, she doesn't. A week later she is more convinced than ever. Did the phone change, or did her attention?
+image: /assets/img/blog/confirmation-bias.svg
 image_alt: A person holding a magnifying glass that lights up only the cards matching the card in their other hand.
 keywords: confirmation bias, confirmation bias examples, what is confirmation bias, cognitive bias, Wason 2-4-6 task
 ---
@@ -25,7 +25,7 @@ Psychologists usually describe three parts.
 | Biased interpretation | We read unclear evidence in our favour | Calling a friend's short reply "rude" because you already think they are upset |
 | Biased memory | We recall the cases that fit | Remembering the days the shortcut was faster and forgetting the days it wasn't |
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/confirmation-bias-2.jpg" alt="Two people reading the same newspaper, each seeing a different highlighted story." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The same information can look like proof to two people who disagree.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/confirmation-bias-2.svg" alt="Two groups reading the same news story, each seeing it as proof of their own view." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">The same information can look like proof to two people who disagree.</figcaption></figure>
 
 ## The classic experiment: Wason's 2-4-6 task
 In 1960, Peter Wason told participants that the numbers 2, 4, 6 followed a secret rule. They could suggest other sets of three numbers and would hear whether each set fitted the rule. Most people guessed something like "even numbers going up by two" and then tested only sets that fitted their guess, such as 8, 10, 12. Every answer came back "yes", so they felt sure. The real rule was simply "any three numbers in increasing order". People rarely tried a set that could have proved their idea wrong, such as 1, 2, 3.
@@ -33,12 +33,12 @@ In 1960, Peter Wason told participants that the numbers 2, 4, 6 followed a secre
 ## Why does the mind do this?
 Checking every belief from scratch would be exhausting, so the brain relies on what it already knows. Beliefs can also be tied to our identity, so evidence against them can feel like a personal attack. Raymond Nickerson's well-known 1998 review showed that the bias appears in science, medicine, law and everyday reasoning.
 
-<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/confirmation-bias-3.jpg" alt="A scale with a heavy pile of agreeing notes on one side and a single small note on the other, held down by a thumb." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block" onerror="this.parentNode.style.display='none'"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Giving extra weight to the evidence that agrees with us.</figcaption></figure>
+<figure class="post-fig" style="margin:2em 0"><img src="../../assets/img/blog/confirmation-bias-3.svg" alt="A balance scale weighed down by evidence that agrees, with a single item of disagreeing evidence." loading="lazy" decoding="async" width="1536" height="1024" style="width:100%;height:auto;border-radius:18px;display:block"><figcaption style="font-size:.85rem;color:#7b6b54;margin-top:8px;text-align:center">Giving extra weight to the evidence that agrees with us.</figcaption></figure>
 
 ## How to reduce confirmation bias
 - **Ask the opposite question.** Instead of "Why am I right?", ask "What would I expect to see if I were wrong?"
 - **Search neutrally.** Use neutral search terms and read at least one good source that disagrees.
-- **Keep a simple tally.** Write down both the hits and the misses, as Meera could with her battery.
+- **Keep a simple tally.** Write down both the hits and the misses, as Maya could with her battery.
 - **Invite a critic.** Ask someone who disagrees to look at your reasoning.
 
 <div class="callout tip"><b>Exam tip</b>Confirmation bias is often tested alongside the availability heuristic and belief perseverance. Confirmation bias is about seeking and favouring agreeing evidence. Belief perseverance is holding on to a belief even after the evidence for it has been discredited.</div>
