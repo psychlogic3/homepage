@@ -70,7 +70,11 @@ def img_or_slot(depth, path, hint, cls="ph", ratio=None, alt="", eager=False):
     if path and has_file(path):
         loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
         return f'<img class="{cls}" src="{asset(depth, path)}" alt="{esc(alt)}" {loading} decoding="async"{style}>'
-    return f'<div class="{cls} slot" data-image="{esc(path or "")}"{style} role="img" aria-label="{esc(alt or hint)}"><span>Image: {esc(hint)}</span></div>'
+    # Not uploaded yet: show the pastel slot, with the picture laid on top. Once the file is uploaded it
+    # appears on its own, without rebuilding; until then the picture removes itself and the slot shows.
+    over = (f'<img src="{asset(depth, path)}" alt="{esc(alt)}" loading="lazy" decoding="async" onerror="this.remove()" '
+            'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1">') if path else ""
+    return f'<div class="{cls} slot" data-image="{esc(path or "")}"{style} role="img" aria-label="{esc(alt or hint)}">{over}<span>Image: {esc(hint)}</span></div>'
 
 # ---------------------------------------------------------------- content
 def parse(path):
@@ -549,7 +553,9 @@ def write(rel, text):
 
 def main():
     posts = load_posts()
-    write("index.html", home(posts))
+    # The home page (index.html) is now hand-made (bee design) and is NOT rebuilt here.
+    # To go back to the generated home page, remove the "#" from the next line.
+    # write("index.html", home(posts))
     blog = library(posts)
     write("blogs/index.html", blog)
     write("blog/index.html", blog)

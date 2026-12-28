@@ -556,3 +556,7 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { .exam:hover .exam-backdrop { transform: none; } }
 
+
+/* Tables and tip boxes: keep soft corners (the theme sets --r-sm to 999px for pill buttons) */
+.tbl { border-radius: 16px; }
+.callout { border-radius: 18px; }
