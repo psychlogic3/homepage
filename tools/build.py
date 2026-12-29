@@ -566,7 +566,7 @@ def main():
     write("404.html", not_found(posts))
     index = [{"t": p["short"], "d": p["description"], "c": CAT[p["category"]][1], "k": p.get("keywords", ""), "u": "blog/" + p["slug"] + "/"} for p in posts]
     write("blog/search-index.json", json.dumps(index, ensure_ascii=False))
-    urls = [("", "1.0"), ("blogs/", "0.9")] + [(f"blog/category/{c[0]}/", "0.6") for c in CATEGORIES] + [(f"blog/{p['slug']}/", "0.8") for p in posts]
+    urls = [("", "1.0"), ("blogs/", "0.9"), ("practice/", "0.9")] + [(f"blog/category/{c[0]}/", "0.6") for c in CATEGORIES] + [(f"blog/{p['slug']}/", "0.8") for p in posts]
     upd = {f"blog/{p['slug']}/": p["updated"] for p in posts}
     today = datetime.date.today().isoformat()
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
