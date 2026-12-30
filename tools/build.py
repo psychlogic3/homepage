@@ -608,7 +608,7 @@ def post_page(p, posts):
 {quiz}
 {faq}
 {refs}
-<div class="a-cta"><h2 class="a-cta-h">Keep learning with PsychLogic</h2><p>Free animated lectures, 1,000+ practice questions and handcrafted notes for psychology students everywhere.</p>
+<div class="a-cta"><h2 class="a-cta-h">Keep learning with PsychLogic</h2><p>Free animated lectures, 1,600 practice questions and handcrafted notes for psychology students everywhere.</p>
 <p class="a-cta-btns"><a class="btn btn-honey" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch lectures</span></a> <a class="btn btn-light" href="{link(2, 'practice/')}">Practice questions</a> <a class="btn btn-light" href="{NOTES}" rel="noopener">Get notes</a></p></div>
 </article>
 </div>
