@@ -40,6 +40,10 @@ Why does a hungry student struggle to care about a lecture on self-esteem? **Abr
 
 The first four are **deficiency needs (D-needs)**: we notice them when they are missing, and the drive fades once they are met. Self-actualisation is a **growth need (B-need, "being")**: the more it is fed, the stronger it gets.
 
+
+[[fig:x1|A watercolour pyramid with five labelled layers: physiological, safety, love and belonging, esteem, self-actualisation.|Maslow's hierarchy, from basic needs to growth.]]
+
+
 ## What self-actualised people look like
 
 Maslow studied people he considered self-actualised, such as Abraham Lincoln and Eleanor Roosevelt. He described them as realistic, accepting of themselves and others, spontaneous, focused on problems outside themselves, and prone to **peak experiences**, moments of deep joy and meaning.
@@ -49,6 +53,10 @@ Maslow studied people he considered self-actualised, such as Abraham Lincoln and
 ## Is it really a pyramid?
 
 The pyramid drawing came from later textbooks, not from Maslow himself. He said the order is **relative, not rigid**: most people have several needs partly met at once, and some (an artist who starves for their work) may reverse the order.
+
+
+[[fig:x2|A watercolour person eating, then locking a door, hugging a friend, receiving a medal, and painting at an easel.|Simplest example: you can't focus on painting when you're hungry.]]
+
 
 ## Criticisms
 

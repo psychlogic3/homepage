@@ -40,6 +40,10 @@ references:
 | 7 | 40–65 years | Generativity vs stagnation | Care |
 | 8 | 65+ years | Integrity vs despair | Wisdom |
 
+
+[[fig:x1|A watercolour winding path with eight labelled stepping stones from trust vs mistrust to integrity vs despair.|Erikson's eight stages across the lifespan.]]
+
+
 ## The stages in everyday life
 
 - **Trust vs mistrust:** a baby whose cries are answered learns the world is reliable.
@@ -61,6 +65,10 @@ references:
 | Span | Ends at adolescence (genital stage) | Whole lifespan |
 | Driver | Id and conflict over pleasure | Society and culture |
 | Outcome | Fixation | A virtue, or its lack |
+
+
+[[fig:x2|A watercolour teenager looking into a mirror that shows several possible future selves.|Identity vs role confusion in adolescence.]]
+
 
 ## Criticisms
 

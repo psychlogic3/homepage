@@ -1,0 +1,255 @@
+{
+ "01": {
+  "slug": "conscious-preconscious-unconscious",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "02": {
+  "slug": "freuds-psychosexual-stages",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "03": {
+  "slug": "nature-vs-nurture",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "04": {
+  "slug": "multi-store-model-of-memory",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "05": {
+  "slug": "types-of-long-term-memory",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "06": {
+  "slug": "gestalt-principles-of-perception",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "07": {
+  "slug": "availability-and-representativeness-heuristics",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "08": {
+  "slug": "anchoring-bias",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "09": {
+  "slug": "fundamental-attribution-error",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "10": {
+  "slug": "groupthink",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "11": {
+  "slug": "self-fulfilling-prophecy",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "12": {
+  "slug": "social-facilitation-and-social-loafing",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "13": {
+  "slug": "carl-rogers-self-concept",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "14": {
+  "slug": "locus-of-control",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "15": {
+  "slug": "gardners-multiple-intelligences",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "16": {
+  "slug": "bronfenbrenner-ecological-systems-theory",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "17": {
+  "slug": "fight-or-flight-response",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "18": {
+  "slug": "cbt-cognitive-triangle",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "19": {
+  "slug": "diathesis-stress-model",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "20": {
+  "slug": "little-albert-experiment",
+  "files": [
+   "w1",
+   "w2"
+  ]
+ },
+ "21": {
+  "covers": [
+   "conscious-preconscious-unconscious",
+   "freuds-psychosexual-stages",
+   "nature-vs-nurture",
+   "multi-store-model-of-memory",
+   "types-of-long-term-memory",
+   "gestalt-principles-of-perception"
+  ]
+ },
+ "22": {
+  "covers": [
+   "availability-and-representativeness-heuristics",
+   "anchoring-bias",
+   "fundamental-attribution-error",
+   "groupthink",
+   "self-fulfilling-prophecy",
+   "social-facilitation-and-social-loafing"
+  ]
+ },
+ "23": {
+  "covers": [
+   "carl-rogers-self-concept",
+   "locus-of-control",
+   "gardners-multiple-intelligences",
+   "bronfenbrenner-ecological-systems-theory",
+   "fight-or-flight-response",
+   "cbt-cognitive-triangle"
+  ]
+ },
+ "24": {
+  "covers": [
+   "diathesis-stress-model",
+   "little-albert-experiment"
+  ]
+ },
+ "25": {
+  "slug": "maslows-hierarchy-of-needs",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "26": {
+  "slug": "piaget-stages-of-cognitive-development",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "27": {
+  "slug": "eriksons-stages-of-psychosocial-development",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "28": {
+  "slug": "attachment-styles-explained",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "29": {
+  "slug": "classical-vs-operant-conditioning",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "30": {
+  "slug": "milgram-obedience-experiment",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "31": {
+  "slug": "cognitive-dissonance",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "32": {
+  "slug": "working-memory",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "33": {
+  "slug": "yerkes-dodson-law",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "34": {
+  "slug": "kohlberg-moral-development",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ },
+ "35": {
+  "slug": "big-five-personality-traits",
+  "files": [
+   "x1",
+   "x2"
+  ]
+ }
+}

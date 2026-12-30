@@ -30,6 +30,10 @@ You know junk food is unhealthy, and you eat it anyway. That small, uncomfortabl
 
 In **Festinger and Carlsmith's 1959 study**, students did a boring task (turning pegs for an hour), then were paid either **$1 or $20** to tell the next participant it was fun. Later, the **$1 group rated the task as more enjoyable**. The $20 group had a clear reason for lying; the $1 group did not, so they eased the dissonance by changing their attitude.
 
+
+[[fig:x1|A watercolour balance scale with 'I care about my health' on one side and 'I smoke' on the other, tipping uneasily.|Two beliefs that clash create dissonance.]]
+
+
 ## Three ways we reduce dissonance
 
 1. **Change the behaviour:** stop eating junk food.
@@ -43,6 +47,10 @@ In **Festinger and Carlsmith's 1959 study**, students did a boring task (turning
 - **Smokers** downplaying health risks.
 
 <div class="callout tip"><b>Exam pairing</b>Contrast dissonance with <strong>Bem's self-perception theory</strong> (1967), which explains the same results without discomfort: we infer our attitudes by watching our own behaviour.</div>
+
+
+[[fig:x2|A watercolour person holding a cigarette and thinking 'it helps me relax' to feel better.|Reducing dissonance by adding a justification.]]
+
 
 ## Why it matters
 

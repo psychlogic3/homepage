@@ -36,6 +36,10 @@ How would you describe someone in five words? Personality psychologists found th
 | **Agreeableness** | Warm, cooperative, trusting | Competitive, sceptical |
 | **Neuroticism** | Prone to worry and mood swings | Calm, emotionally stable |
 
+
+[[fig:x1|A watercolour hand with five fingers, each labelled openness, conscientiousness, extraversion, agreeableness, neuroticism.|The Big Five, one finger each (OCEAN).]]
+
+
 ## Where the model came from
 
 The **lexical hypothesis** says important traits become words. **Allport and Odbert (1936)** listed thousands of trait words; **Raymond Cattell** reduced them to 16 factors; later factor analyses kept arriving at five. **Lewis Goldberg** named them the Big Five, and **Costa and McCrae** built the **NEO Personality Inventory**.
@@ -48,6 +52,10 @@ The **lexical hypothesis** says important traits become words. **Allport and Odb
 - **Neuroticism** is linked to anxiety and depression risk.
 - **Agreeableness** relates to relationship satisfaction.
 - Traits are fairly stable in adulthood but do shift: people tend to become more conscientious and agreeable, and less neurotic, with age.
+
+
+[[fig:x2|Five small watercolour scenes: a person at a gallery, a tidy planner, a party, a person helping a neighbour, a person worrying.|What each trait can look like.]]
+
 
 ## Criticisms
 

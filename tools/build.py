@@ -105,6 +105,13 @@ def parse(path):
         body = markdown.markdown(body, extensions=["tables", "sane_lists"])
         # wrap tables for phones
         body = body.replace("<table>", '<div class="tbl"><table>').replace("</table>", "</table></div>")
+    def fig(mm):
+        name, alt, cap = (mm.group(1).split("|") + ["", ""])[:3]
+        src = f"../../assets/img/blog/{slug}-{name.strip()}.webp"
+        capt = f'<figcaption>{cap.strip()}</figcaption>' if cap.strip() else ""
+        return (f'<figure class="post-fig wc"><img src="{src}" alt="{esc(alt.strip())}" loading="lazy" decoding="async" '
+                f'onerror="this.closest(\'figure\').remove()">{capt}</figure>')
+    body = re.sub(r"(?:<p>)?\[\[fig:(.*?)\]\](?:</p>)?", fig, body)
     # give every h2 an id for the table of contents
     def add_id(mm):
         text = re.sub(r"<[^>]+>", "", mm.group(1))
@@ -153,7 +160,7 @@ def head(depth, title, desc, path, jsonld=(), ogtype="website", image=None, noin
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n' for j in jsonld)
     robots = "noindex" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"
     return f"""<!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -161,55 +168,60 @@ def head(depth, title, desc, path, jsonld=(), ogtype="website", image=None, noin
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}">
 <meta name="robots" content="{robots}">
-<meta name="theme-color" content="#E4EEE7">
+<meta name="theme-color" content="#faf4ea">
 <meta property="og:type" content="{ogtype}"><meta property="og:site_name" content="PsychLogic">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canon}"><meta property="og:image" content="{og}"><meta property="og:locale" content="en_IN">
+<meta property="og:url" content="{canon}"><meta property="og:image" content="{og}"><meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{asset(depth, '/assets/img/icon-192.png')}" type="image/png">
 <link rel="apple-touch-icon" href="{asset(depth, '/assets/img/apple-touch-icon.png')}">
 <link rel="manifest" href="{asset(depth, '/site.webmanifest')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{asset(depth, '/assets/css/site.css')}">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{asset(depth, '/assets/css/blog.css')}?v=2">
 {ld}</head>
 <body data-root="{'../' * depth}" data-preview="{1 if PREVIEW else 0}">
 <a class="skip" href="#main">Skip to content</a>
 """
 
 def nav(depth, current=""):
-    def a(label, path, key):
-        cur = ' aria-current="page"' if key == current else ""
+    def a(label, path, key=""):
+        cur = ' aria-current="page"' if key and key == current else ""
         return f'<a href="{link(depth, path)}"{cur}>{label}</a>'
     return f"""<header class="nav"><div class="wrap nav-in">
 <a class="brand" href="{link(depth, '')}" aria-label="PsychLogic home"><img src="{asset(depth, LOGO_IMG)}" alt="" width="36" height="36"><span>PsychLogic</span></a>
 <nav class="links" id="links" aria-label="Main">
-{a("Lectures", "#lectures", "lectures")}{a("How we teach", "#simpler", "how")}{a("Blog", "blogs/", "blog")}{a("Founder", "#founder", "founder")}{a("Contact", "#contact", "contact")}
+{a("Videos &amp; notes", "#notes")}{a("Practice", "practice/", "practice")}<a href="{FORMS}/support-group/">Support group</a>{a("Contact us", "#contact")}
 </nav>
 <div class="nav-act">
-<a class="btn btn-dark nav-cta" href="{link(depth, '#courses')}">Courses</a>
+<a class="nav-cta{' on' if current == 'blog' else ''}" href="{link(depth, 'blogs/')}">Blog</a>
 <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">{ICON['menu']}</button>
 </div>
 </div></header>
 """
 
 def footer(depth, posts):
-    cats = "".join(f'<li><a href="{link(depth, "blog/category/" + c[0] + "/")}">{esc(c[1])}</a></li>' for c in CATEGORIES)
+    cats = "".join(f'<li><a href="{link(depth, "blog/category/" + c[0] + "/")}">{esc(c[1])}</a></li>' for c in CATEGORIES if c[0] != "exam-guides")
     latest = "".join(f'<li><a href="{link(depth, "blog/" + p["slug"] + "/")}">{esc(p["short"])}</a></li>' for p in posts[:6])
     return f"""<footer class="foot"><div class="wrap">
-<div class="foot-top"><p class="foot-line">Taking psychology to the next level.</p>
-<a class="btn btn-dark" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch free lectures</span></a></div>
+<div class="foot-top"><div class="foot-brand"><img src="{asset(depth, LOGO_IMG)}" alt="" width="52" height="52"><div><strong>PsychLogic</strong><span>Where psychology meets strategy.</span></div></div>
+<a class="btn btn-honey" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch free lectures</span></a></div>
 <div class="foot-cols">
 <div><h2>Topics</h2><ul>{cats}</ul></div>
-<div><h2>Popular</h2><ul>{latest}</ul></div>
+<div><h2>New on the blog</h2><ul>{latest}</ul></div>
 <div><h2>PsychLogic</h2><ul>
-<li><a href="{FORMS}" rel="noopener">Courses &amp; mock tests</a></li>
+<li><a href="{link(depth, 'blogs/')}">Blog</a></li>
+<li><a href="{link(depth, 'practice/')}">Practice questions</a></li>
+<li><a href="{link(depth, 'ad/')}">Explore playlists</a></li>
 <li><a href="{NOTES}" rel="noopener">Notes</a></li>
-<li><a href="{FORMS}/support-group" rel="noopener">Support group</a></li>
-<li><a href="tel:{PHONE_TEL}">{PHONE}</a></li>
-<li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
+<li><a href="{FORMS}/support-group/" rel="noopener">Support group</a></li>
+<li><a href="{FORMS}" rel="noopener">All forms</a></li></ul></div>
+<div><h2>Contact</h2><ul>
+<li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+<li><a href="{YT}" rel="noopener">YouTube</a></li>
+<li><a href="https://wa.me/{PHONE_TEL.lstrip('+')}" rel="noopener">WhatsApp</a></li></ul></div>
 </div>
-<p class="legal">© {datetime.date.today().year} PsychLogic. Founded by {FOUNDER}. Educational content, not a substitute for professional diagnosis or treatment.</p>
+<p class="legal">© {datetime.date.today().year} PsychLogic. Educational content, not a substitute for professional diagnosis or treatment.</p>
 </div></footer>
 """
 
@@ -222,10 +234,19 @@ ORG = {"@context": "https://schema.org", "@type": "EducationalOrganization", "@i
        "telephone": PHONE_TEL, "founder": {"@type": "Person", "name": FOUNDER, "jobTitle": "Founder"},
        "sameAs": [YT]}
 
+def cover(depth, p, cls):
+    """Cover picture if uploaded, otherwise a soft tinted panel with the topic name (no 'Image:' placeholder text)."""
+    c = CAT[p["category"]]
+    if p.get("image") and has_file(p["image"]):
+        return f'<img class="{cls}" src="{asset(depth, p["image"])}" alt="" loading="lazy" decoding="async">'
+    over = (f'<img src="{asset(depth, p["image"])}" alt="" loading="lazy" decoding="async" onerror="this.remove()" '
+            'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1">') if p.get("image") else ""
+    return f'<div class="{cls} fallback tint-{c[3]}" aria-hidden="true">{over}<b>{esc(p["short"])}</b></div>'
+
 def card(depth, p, size=""):
     c = CAT[p["category"]]
     return (f'<a class="card {size} reveal" href="{link(depth, "blog/" + p["slug"] + "/")}">'
-            f'{img_or_slot(depth, p["image"], p["image_hint"], "card-img tint-" + c[3], alt="")}'
+            f'{cover(depth, p, "card-img")}'
             f'<span class="card-cat">{esc(c[1])}</span><span class="card-title">{esc(p["short"])}</span>'
             f'<span class="card-meta">{p["mins"]} min read</span></a>')
 
@@ -414,18 +435,22 @@ def library(posts):
     out += nav(1, "blog")
     out += f"""<main id="main">
 <section class="hero hero-small blog-hero" id="search"><div class="wrap cat-hero">
-<div><h1>The Psychology Blog</h1>
-<p class="lead">Explore {len(posts)} illustrated guides, from the science of memory to the way groups shape our decisions.</p>
+<div><p class="kicker">The PsychLogic blog</p><h1>Psychology, <em>explained simply.</em></h1>
+<p class="lead">{len(posts)} illustrated guides with simple examples, diagrams and free video lectures, from the science of memory to the way groups shape our decisions.</p>
 {search_box()}</div>
-{img_or_slot(1, "/assets/img/home/about.jpg", "books in afternoon light", "cat-hero-img", eager=True)}
+
 </div></section>
 <section class="sec"><div class="wrap">
-<div class="sec-head"><h2>Psychology theories explained in simple words</h2></div>
-<div class="cards theory-cards">{''.join(card(1, p) for p in theories)}</div>
+<div class="sec-head"><h2>Newest guides</h2></div>
+<div class="cards cards-new">{''.join(card(1, p, "big" if i == 0 else "") for i, p in enumerate(posts[:7]))}</div>
 </div></section>
 <section class="sec sec-tint"><div class="wrap">
 <div class="sec-head"><h2>Browse by theme</h2></div>
 <div class="cat-rows">{cat_rows}</div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="sec-head"><h2>Psychology concepts explained in simple words</h2></div>
+<div class="cards theory-cards">{''.join(card(1, p) for p in theories)}</div>
 </div></section>
 <section class="sec"><div class="wrap">
 <div class="sec-head"><h2>More psychology guides</h2></div>
@@ -451,9 +476,9 @@ def category_page(c, posts):
     out += nav(3, "blog")
     out += f"""<main id="main">
 <section class="hero hero-small tint-{c[3]}"><div class="wrap cat-hero">
-<div><nav class="crumbs" aria-label="Breadcrumb"><a href="{link(3, '')}">Home</a> / <a href="{link(3, 'blogs/')}">Topics</a></nav>
+<div><nav class="crumbs" aria-label="Breadcrumb"><a href="{link(3, '')}">Home</a><span>›</span><a href="{link(3, 'blogs/')}">Blog</a></nav>
 <h1>{esc(c[1])}</h1><p class="lead">{esc(c[2])}</p></div>
-{img_or_slot(3, "/assets/img/categories/" + c[0] + ".jpg", c[4], "cat-hero-img")}
+
 </div></section>
 <section class="sec"><div class="wrap"><div class="cards">{body}</div></div></section>
 </main>
@@ -461,20 +486,69 @@ def category_page(c, posts):
     out += footer(3, posts) + scripts(3)
     return out
 
+VIDEO_MAP = {  # PsychLogic videos for posts that don't name one in their front matter
+ "asch-conformity": ("nqNYPeMbp_0", "Conformity Bias Explained"),
+ "attachment-styles-explained": ("_tXCjJz1UtA", "The 4 Attachment Styles Explained"),
+ "bandura-social-learning-theory": ("3CbobcnrYD0", "Learning: Pavlov, Skinner and Bandura"),
+ "beck-cognitive-model": ("GC4-7CZzGtM", "Psychological Treatments (Psychotherapy)"),
+ "borderline-personality-disorder": ("pCAdpiVXlNg", "Cluster B Personality Disorders"),
+ "burnout": ("QHDFBKYhzfw", "Stress and Health"),
+ "bystander-effect": ("k2KnI86anMA", "The Bystander Effect"),
+ "classical-vs-operant-conditioning": ("jMHFiqmiNuY", "Operant Conditioning (B.F. Skinner)"),
+ "classification-and-clinical-formulation": ("uU0DW9pUnqk", "Diagnosis & Classification"),
+ "cognitive-dissonance": ("LxG1pRWPy3A", "Cognitive Dissonance (Festinger)"),
+ "confirmation-bias": ("1PcR4Gpw2n8", "Cognition: Thinking, Language and Intelligence"),
+ "correlation-and-causation": ("w2efTh4-Aoc", "Correlational Research"),
+ "defense-mechanisms": ("b3WShc_gYL8", "Freud & Defense Mechanisms"),
+ "dsm-5-tr-explained": ("uU0DW9pUnqk", "Diagnosis & Classification"),
+ "dual-process-theory": ("1PcR4Gpw2n8", "Cognition: Thinking, Language and Intelligence"),
+ "emotional-intelligence": ("8gMA1FyhZqc", "Motivation and Emotion"),
+ "eriksons-stages-of-psychosocial-development": ("od78FBL5i3M", "Erikson's Stages of Psychosocial Development"),
+ "experimental-designs": ("PNj43G2r-FM", "Experimental Design"),
+ "freud-id-ego-superego": ("Sg7z_yiYRIA", "Psychoanalysis"),
+ "how-stress-appraisal-works": ("QHDFBKYhzfw", "Stress and Health"),
+ "independent-dependent-confounding-variables": ("pQae2qPdL-4", "Types of Variables in Research"),
+ "kohlberg-moral-development": ("4OT5weXctYQ", "Kohlberg's Theory of Moral Development"),
+ "learned-helplessness": ("RU2d-l2W5Tw", "Depressive Disorders (DSM-5-TR)"),
+ "maslows-hierarchy-of-needs": ("8gMA1FyhZqc", "Motivation and Emotion"),
+ "piaget-stages-of-cognitive-development": ("Chj8ElMaxGc", "Piaget's Theory of Cognitive Development"),
+ "placebo-effect": ("FowYwYnpAgU", "Experimental Control: Placebo & Double-Blind"),
+ "reliability-and-validity": ("i7HrZOk-H4E", "Internal Validity & Its Threats"),
+ "retrieval-practice": ("HHMe9CFUm_s", "Memory"),
+ "self-determination-theory": ("8gMA1FyhZqc", "Motivation and Emotion"),
+ "skinner-schedules-of-reinforcement": ("GEqxkIyvqB8", "Types of Reinforcement & Punishment"),
+ "sternberg-triangular-theory-of-love": ("Q1iOmClJFTE", "Why Do We Fall in Love?"),
+ "theories-of-emotion": ("S0oIq3snHWc", "Theories of Emotion Explained"),
+ "vygotsky-zone-of-proximal-development": ("CcGY1jF3RoI", "Development Across the Life Span"),
+ "working-memory": ("HHMe9CFUm_s", "Memory"),
+ "yerkes-dodson-law": ("8gMA1FyhZqc", "Motivation and Emotion"),
+}
+PRACTICE_SUBJECT = {"clinical": "Clinical & abnormal", "theories": "Personality", "learning-cognition": "Cognitive psychology",
+    "development": "Development", "social": "Social psychology", "relationships": "Social psychology", "research": "Research & statistics"}
+
 def post_page(p, posts):
     c = CAT[p["category"]]
     url = f"{SITE}/blog/{p['slug']}/"
     toc = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', p["body"])
-    vid = ""
     intro = f'<p class="theory-hook">{esc(p["hook"])}</p>' if p.get("hook") else f'<p class="lead">{esc(p["description"])}</p>'
-    illustration = img_or_slot(2, p["image"], p["image_hint"], "a-img tint-" + c[3],
-                               alt=p.get("image_alt", ""), eager=bool(p.get("hook")))
-    if p.get("series") == "theory":
-        illustration = f'<figure class="theory-illustration">{illustration}</figure>'
+    hero_img = ""
+    if p.get("image") and has_file(p["image"]):
+        hero_img = f'<figure class="a-cover"><img src="{asset(2, p["image"])}" alt="{esc(p.get("image_alt", ""))}" fetchpriority="high" decoding="async"></figure>'
+    vid_id = vtitle = ""
     if p.get("video"):
         parts = [x.strip() for x in p["video"].split("|")]
-        vid_id, vtitle, vdur = (parts + ["", "", ""])[:3]
-        vid = f'<div class="vembed" data-yt="{esc(vid_id)}" data-title="{esc(vtitle)}" data-dur="{esc(vdur)}"><a href="https://www.youtube.com/watch?v={esc(vid_id)}">Watch: {esc(vtitle)}</a></div>'
+        vid_id, vtitle = (parts + ["", ""])[:2]
+    elif p["slug"] in VIDEO_MAP:
+        vid_id, vtitle = VIDEO_MAP[p["slug"]]
+    vid = ""
+    if vid_id:
+        vid = (f'<aside class="watch"><p class="watch-k">{ICON["yt"]} Watch the lecture</p>'
+               f'<div class="vembed" data-yt="{esc(vid_id)}" data-title="{esc(vtitle)}"><a href="https://www.youtube.com/watch?v={esc(vid_id)}">Watch: {esc(vtitle)}</a></div>'
+               f'<p class="watch-t">{esc(vtitle)} <a href="https://www.youtube.com/watch?v={esc(vid_id)}" rel="noopener">Open on YouTube ↗</a></p></aside>')
+    body = p["body"]
+    if vid:  # place the video after the first section, where readers decide whether to keep going
+        h2s = [m.start() for m in re.finditer(r'<h2 id=', body)]
+        body = body[:h2s[1]] + vid + body[h2s[1]:] if len(h2s) > 1 else body + vid
     take = ""
     if p["takeaways"]:
         take = '<aside class="takeaways"><h2 class="takeaways-h">Key takeaways</h2><ul>' + "".join(f"<li>{esc(t)}</li>" for t in p["takeaways"]) + "</ul></aside>"
@@ -485,6 +559,12 @@ def post_page(p, posts):
     refs = ""
     if p["references"]:
         refs = '<h2 id="sources">Sources</h2><ol class="refs">' + "".join(f"<li>{esc(r)}</li>" for r in p["references"]) + "</ol>"
+    subj = PRACTICE_SUBJECT.get(p["category"])
+    quiz = ""
+    if subj:
+        from urllib.parse import quote
+        quiz = (f'<aside class="quiz-cta"><div><b>Test yourself</b><p>Free practice questions on {esc(subj.lower())}, with simple explanations.</p></div>'
+                f'<a class="btn btn-honey" href="{link(2, "practice/")}?subject={quote(subj)}">Start practising →</a></aside>')
     related = [q for q in posts if q["slug"] != p["slug"] and q["category"] == p["category"]]
     related += [q for q in posts if q["slug"] != p["slug"] and q not in related]
     jsonld = [
@@ -493,39 +573,46 @@ def post_page(p, posts):
          "datePublished": p["date"], "dateModified": p["updated"],
          "author": {"@type": "Organization", "name": "Team PsychLogic", "url": SITE + "/"},
          "publisher": {"@type": "Organization", "name": "PsychLogic", "logo": {"@type": "ImageObject", "url": SITE + LOGO_IMG}},
-         "mainEntityOfPage": url, "articleSection": c[1], "keywords": p.get("keywords", ""), "inLanguage": "en-IN"},
+         "mainEntityOfPage": url, "articleSection": c[1], "keywords": p.get("keywords", ""), "inLanguage": "en"},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": c[1], "item": f"{SITE}/blog/category/{c[0]}/"},
-            {"@type": "ListItem", "position": 3, "name": p["short"], "item": url}]}]
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blogs/"},
+            {"@type": "ListItem", "position": 3, "name": c[1], "item": f"{SITE}/blog/category/{c[0]}/"},
+            {"@type": "ListItem", "position": 4, "name": p["short"], "item": url}]}]
+    if vid_id:
+        jsonld.append({"@context": "https://schema.org", "@type": "VideoObject", "name": vtitle or p["short"],
+            "description": p["description"], "thumbnailUrl": f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg",
+            "uploadDate": p["date"], "embedUrl": f"https://www.youtube.com/embed/{vid_id}", "contentUrl": f"https://www.youtube.com/watch?v={vid_id}"})
     if p["faq"]:
         jsonld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}} for q, a in p["faq"]]})
     out = head(2, f'{p["title"]} | PsychLogic', p["description"], f"blog/{p['slug']}/", jsonld, "article", p["image"])
     out += '<div class="progress" aria-hidden="true"></div>' + nav(2, "blog")
-    toc_html = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>' for i, t in toc)
+    toc_items = [(i, re.sub("<[^>]+>", "", t)) for i, t in toc] + ([("faq", "FAQs")] if p["faq"] else [])
+    toc_html = "".join(f'<li><a href="#{i}">{esc(html.unescape(t))}</a></li>' for i, t in toc_items)
     out += f"""<main id="main" class="article">
-<div class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="{link(2, '')}">Home</a> / <a href="{link(2, 'blog/category/' + c[0] + '/')}">{esc(c[1])}</a></nav>
-<header class="a-head">
+<header class="a-head tint-{c[3]}"><div class="wrap a-head-in">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{link(2, '')}">Home</a><span>›</span><a href="{link(2, 'blogs/')}">Blog</a><span>›</span><a href="{link(2, 'blog/category/' + c[0] + '/')}">{esc(c[1])}</a></nav>
 <h1>{esc(p["title"])}</h1>
 {intro}
-<p class="byline">By Team PsychLogic <span aria-hidden="true">|</span> Updated <time datetime="{p['updated']}">{nice_date(p['updated'])}</time> <span aria-hidden="true">|</span> {p['mins']} min read</p>
-</header>
-{illustration}
+<p class="byline"><img src="{asset(2, LOGO_IMG)}" alt="" width="28" height="28"><span>By <b>Team PsychLogic</b></span><span>Updated <time datetime="{p['updated']}">{nice_date(p['updated'])}</time></span><span>{p['mins']} min read</span></p>
+</div></header>
+<div class="wrap">
+{hero_img}
 <div class="a-grid">
+<aside class="toc" aria-label="On this page"><details><summary class="toc-h">On this page</summary><ol>{toc_html}</ol></details></aside>
+<script>if(matchMedia("(min-width:961px)").matches)document.querySelector(".toc details").open=true</script>
 <article class="prose">
 {take}
-{p["body"]}
-{vid}
+{body}
+{quiz}
 {faq}
 {refs}
-<div class="a-cta"><h2 class="a-cta-h">Studying this for an exam?</h2><p>Free animated lectures, mock tests with explanations and notes for psychology students everywhere.</p>
-<p><a class="btn btn-dark" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch lectures</span></a> <a class="btn btn-light" href="{FORMS}" rel="noopener">See courses</a></p></div>
+<div class="a-cta"><h2 class="a-cta-h">Keep learning with PsychLogic</h2><p>Free animated lectures, 1,000+ practice questions and handcrafted notes for psychology students everywhere.</p>
+<p class="a-cta-btns"><a class="btn btn-honey" href="{YT}" rel="noopener">{ICON['yt']}<span>Watch lectures</span></a> <a class="btn btn-light" href="{link(2, 'practice/')}">Practice questions</a> <a class="btn btn-light" href="{NOTES}" rel="noopener">Get notes</a></p></div>
 </article>
-<aside class="toc" aria-label="On this page"><h2 class="toc-h">On this page</h2><ol>{toc_html}</ol></aside>
 </div>
-<section class="sec related"><div class="sec-head"><h2>Keep reading</h2></div>
+<section class="related"><h2>Keep reading</h2>
 <div class="cards">{''.join(card(2, q) for q in related[:3])}</div></section>
 </div>
 </main>

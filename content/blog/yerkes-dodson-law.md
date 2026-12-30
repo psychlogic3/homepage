@@ -16,10 +16,18 @@ The Yerkes–Dodson law is often used to explain how performance can change with
 
 <aside class="concept-sequence" aria-label="Yerkes–Dodson law in steps"><ol><li>Arousal changes</li><li>Task demands change</li><li>Performance depends on both</li></ol></aside>
 
+
+[[fig:x1|A watercolour inverted-U curve with arousal on the x-axis and performance on the y-axis, labelled bored, best zone and panicked.|Performance peaks at moderate arousal.]]
+
+
 ## Two everyday examples
 A sprinter feels sharper after hearing the starting announcements. A student who has to solve a multi-step problem may find intense nerves take up their attention. A person under the same pressure might manage familiar arithmetic much more easily than a new problem.
 ## What happened in the original experiment?
 In 1908, Robert Yerkes and John Dodson studied how the strength of a stimulus affected how quickly mice learned a discrimination task. The relationship depended on how hard the discrimination was. The broader story about everyday stress and performance is a later application of that idea, rather than something the original experiment measured in people.
+
+[[fig:x2|A watercolour student at three desks: yawning, focused, and panicking.|Too little, just right, too much.]]
+
+
 ## Is there one ideal level of arousal?
 There is no single level for every task. Remember to consider difficulty, practice and the particular outcome you want to measure.
 

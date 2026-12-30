@@ -14,6 +14,10 @@ keywords: Milgram experiment, Milgram obedience study, obedience to authority, M
 ## What did Milgram want to know?
 In 1961, Stanley Milgram, a psychologist at Yale University, wanted to understand how ordinary people could follow orders to harm others, a question raised by the trial of Nazi official Adolf Eichmann. He designed a study to test how far people would go when an authority figure told them to hurt someone.
 
+
+[[fig:x1|A watercolour diagram of three people: an experimenter in a lab coat, a teacher at a shock machine, and a learner behind a wall.|The set-up of Milgram's study.]]
+
+
 ## How the experiment worked
 Volunteers were told the study was about **learning and punishment**. Each volunteer became the "teacher". The "learner" was actually an actor working with Milgram. Whenever the learner gave a wrong answer, the teacher had to press a switch on a shock machine, going up in 15-volt steps from 15 to 450 volts. **No real shocks were given**, but the teacher didn't know that. As the voltage rose, the learner complained, screamed and finally went silent. If the teacher hesitated, the experimenter used set prompts, such as "The experiment requires that you continue."
 
@@ -23,6 +27,10 @@ Volunteers were told the study was about **learning and punishment**. Each volun
 
 ## What did he find?
 In the best-known version, published in 1963, **26 of 40 men (65%) went all the way to 450 volts**. Every participant went to at least 300 volts. Many were clearly upset, sweating, trembling or laughing nervously, but they still continued.
+
+
+[[fig:x2|A watercolour bar chart showing 65% of participants going to the full 450 volts.|65% obeyed to the end.]]
+
 
 ## What changed obedience?
 Milgram ran many variations. Obedience fell when:
