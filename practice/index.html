@@ -191,9 +191,13 @@ const base=()=>Q.filter(q=>(!st.exam||q.x.includes(st.exam))&&(!st.country||q.x.
 const inPick=q=>!st.pick||(st.mode==='sub'?q.s===st.pick:q.b===st.pick);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
 
-function chips(){const b=base();
-  const items=st.mode==='sub'?D.SUBJECTS.map(s=>({k:s,l:esc(s),n:b.filter(q=>q.s===s).length}))
+/* hide the past-paper option when the chosen exam/country has none, so no filter ends up empty */
+function fixSrc(){const any=Q.some(isPyqFor),o=fS.querySelector('option[value="pyq"]');
+  o.hidden=o.disabled=!any;if(!any&&st.src==='pyq'){st.src='';}fS.value=st.src;}
+function chips(){fixSrc();const b=base();
+  let items=st.mode==='sub'?D.SUBJECTS.map(s=>({k:s,l:esc(s),n:b.filter(q=>q.s===s).length}))
     :Object.entries(D.BOOKS).map(([k,v])=>({k,l:`${esc(v.n)} <small>${esc(v.a)}</small>`,n:b.filter(q=>q.b===k).length}));
+  items=items.filter(i=>i.n>0);if(st.pick&&!items.some(i=>i.k===st.pick))st.pick='';
   $('chips').innerHTML=`<button type="button" class="chip" data-k="" aria-pressed="${!st.pick}">All <span class="n">${b.length}</span></button>`+
     items.map(i=>`<button type="button" class="chip" data-k="${esc(i.k)}" aria-pressed="${st.pick===i.k}">${i.l} <span class="n">${i.n}</span></button>`).join('');
   const e=D.EXAMS[st.exam],box=$('examinfo');
@@ -203,7 +207,7 @@ function chips(){const b=base();
   document.querySelectorAll('.count button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.n===st.n));}
 
 /* build a set: past-paper questions for the chosen exam first, then the rest, each group shuffled */
-function build(){const pool=base().filter(inPick);
+function build(){fixSrc();if(st.pick&&!base().some(q=>st.mode==='sub'?q.s===st.pick:q.b===st.pick))st.pick='';const pool=base().filter(inPick);
   const first=shuffle(pool.filter(isPyqFor)),rest=shuffle(pool.filter(q=>!isPyqFor(q)));
   st.set=[...first,...rest].slice(0,st.n).map(q=>q.id);st.ans={};
   st.perm={};st.set.forEach(id=>st.perm[id]=shuffle([0,1,2,3]));}  /* answer options in a new random order each set */
